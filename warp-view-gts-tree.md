@@ -8,7 +8,7 @@
 - --gts-labelvalue-font-color : Font color for label value
 - --gts-stack-font-color : Font color for the stack level label
 - --gts-tree-expanded-icon : Icon for the expanded state of the stack level
-- --gts-tree-collapsed-icon : Icon for the collapsed state of the stack level (not implemented)
+- --gts-tree-collapsed-icon : Icon for the collapsed state of the stack level
 
 ## Attributes
 
