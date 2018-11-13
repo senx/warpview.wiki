@@ -6,7 +6,7 @@ Example :
 
 ```html
  <warp-view-tile 
-  url="https://warp.cityzendata.net/api/v0/exec" 
+  url="warp 10 url" 
   responsive="true" 
   unit="°C" 
   type="text"
