@@ -43,7 +43,7 @@ This a collection of charting [web components](https://fr.wikipedia.org/wiki/Com
 
 ## Components
 
-- [WarpScript Tile](components/warp-view-tile)
+- [WarpScript Tile](warp-view-tile)
 - [Map](components/warp-view-map.md)
 - [Line chart](components/warp-view-chart.md)
 - [Bar chart](components/warp-view-bar.md)
