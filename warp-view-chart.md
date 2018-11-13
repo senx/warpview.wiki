@@ -19,7 +19,7 @@ Displays a line chart
 | type | `string` | 'line' | Possible values are: 'line', 'area', 'step' |
 | unit | `string` | '' | Unit used |
 | showLegend | `boolean` | true | Shows a legend |
-| standalone | `boolean` | false | If used with [warp-view-annotation](warp-view-annotation.md) |
+| standalone | `boolean` | false | If used with [warp-view-annotation](warp-view-annotation) |
 | responsive | `boolean` | false | Fit the parent space |
 | hiddenData | `string[]` | List of concatenated class names and labels to hide. (ie: `com.class.name{label=a,label=b}` |
 | options | `object` | | Serialized JSON representation of display options |
