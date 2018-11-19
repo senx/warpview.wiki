@@ -24,17 +24,26 @@ Example :
 
 | Name | Type | Default | Description |
 |------|------|---------|-------------|
-| data | `object` | | Serialized JSON representation of data to display, according to the chart type |
 | options | `object` | | Serialized JSON representation of display options |
 | unit | `string` | '' | Unit used |
 | unit | `type` | 'line' | Chart type, possible value are are: 'line', 'scatter', 'step', 'area', 'bubble', 'pie', 'gauge', 'doughnut', 'polar', 'radar', 'bar', 'text', 'image', 'plot'  |
-| chartTitle | `string` | '' | Main title |
-| showLegend | `boolean` | true | Shows a legend |
+| chart-title | `string` | '' | Main title |
+| show-legend | `boolean` | true | Shows a legend |
 | responsive | `boolean` | false | Fit the parent space |
+| gts-filter | `string` | '' | GTS Selector regular expression to filter displayed GTS |
 | url | `string` | | URL of the Warp 10 endpoint |
 
-## Data format
+## Data format produced by WarpScript
 
+```json
+[{
+    "c": "class.name", 
+    "l": { "label1": "label value"},  
+    "a": { "attribute1": "attribute value"},
+    "v" : [[0,0,0,true], [0,"a"]]
+}, ... ]
+```
+or 
 
 ```json
 {
