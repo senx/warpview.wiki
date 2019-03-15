@@ -86,8 +86,8 @@ Heat-data is an array of positions with for each an intensity value between 0 an
 ## Example :
 
     <warp-view-map data=
-      '[{
-        "gts":[
+      '{
+        "data":[
             {"c":"","l":{},"a":{},"v":[
               [1460540141224657,51.45877850241959,-0.01000002957880497,1000,8.090169943749475],
               [1460540131224657,51.49510562885553,-0.02000005915760994,1000,3.0901699437494745],
@@ -137,6 +137,6 @@ Heat-data is an array of positions with for each an intensity value between 0 an
             {"edgeColor":"#ffa", "radius":20, "fillColor":"#0f0"},
             {"fillColor":"#00f"},
             {}
-        ]}]'
+        ]}'
     heat-controls=true heat-data="[[51.4,-0.3, 0.3], [51.4,-0.32, 0.6], [51.1,-0.32, 0.4], [51.1,-0.315, 0.5], [51.105,-0.31, 0.9], [51.5,-0.3, 0.5], [51.6,-0.3, 0.7], [51.3, -0.3, 1]]"
     />
