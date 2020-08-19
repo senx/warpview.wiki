@@ -16,7 +16,7 @@
 ## Charts types
 
 - [line3d](warp-view-3d-line)
-- spectrum
+- [spectrum](warp-view-spectrum)
     - histogram2dcontour
     - histogram2d
 - [chart](warp-view-chart)

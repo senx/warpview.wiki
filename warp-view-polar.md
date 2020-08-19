@@ -51,7 +51,7 @@
     NEWGTS 'series' $j TOSTRING + RENAME 'gts' STORE
     0 10 <%
         'i' STORE
-        $gts NOW $i RAND + STU * - NaN NaN NaN $i RAND +  ADDVALUE DROP
+        $gts NOW $i RAND + STU * - NaN NaN NaN $i RAND + ADDVALUE DROP
     %> FOR
     $gts
 %> FOR

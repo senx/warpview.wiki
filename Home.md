@@ -36,8 +36,14 @@ This a collection of charting [web components](https://fr.wikipedia.org/wiki/Com
 
 ## Components
 
+### Utilities
+
+- [spinner](warp-view-spinner)
+
+### Charts types
+
 - [line3d](warp-view-3d-line)
-- spectrum
+- [spectrum](warp-view-spectrum)
     - histogram2dcontour
     - histogram2d
 - [chart](warp-view-chart)

@@ -1,16 +1,30 @@
 # Spectrum chart
 
+    type = histogram2dcontour
+
+![histogram2dcontour](assets/histogram2dcontour.png)
+
+    type = histogram2d
+
+![histogram2d](assets/histogram2d.png)
+
+## CSS vars
+
+- Tooltip
+    - --warp-view-chart-legend-bg
+    - --warp-view-chart-legend-color
+- Size
+    - --warp-view-chart-width
+    - --warp-view-chart-height
+- Colors
+    - --warp-view-chart-grid-color
+    - --warp-view-font-color
+
 ## Specific attributes
 [See common attributes](common-attributes)
 
-| Name | Type | Default | Description |
-|------|------|---------|-------------|
-
 ## Events
 [See common events](common-events)
-
-| Name | Type | Description |
-|------|------|-------------|
 
 ## Data format
 
@@ -38,93 +52,20 @@
 | histfunc | `string` | 'count' | Specifies the binning function used for this histogram trace. Accepted values are: 'count', 'sum', 'avg', 'min' and 'max'.  |
 
 
+## Sample
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## CSS vars
-
-- --warp-view-chart-width : Width
-- --warp-view-chart-height : Height
-- --warp-view-font-color : Title font color
-
-
-## Attributes
-
-| Name | Type | Default | Description |
-|------|------|---------|-------------|
-| unit | `string` | '' | Unit used |
-| showLegend | `boolean` | true | Shows a legend |
-| responsive | `boolean` | false | Fit the parent space |
-| width | `string` | '' | Fixed width |
-| height | `string` | '' | Fixed height |
-| options | `object` | | Serialized JSON representation of display options |
-| data | `object` | | Serialized JSON representation of data to display |
-
-## Data format
-
-
-```json
-{
-  "data": [{
-    "c": "class.name", 
-    "l": { "label1": "label value"},  
-    "a": { "attribute1": "attribute value"},
-    "v" : [[0,0,0,4], [0,2]]
-   }]
-}
+```html
+<warpview-tile
+          url="https://warp.senx.io/api/v0/exec"
+          responsive="true"
+          type="histogram2dcontour">
+0 2 <% 'j' STORE
+    NEWGTS 'series' $j TOSTRING + RENAME 'gts' STORE
+    0 10 <%
+        'i' STORE
+        $gts NOW $i RAND + STU * - NaN NaN NaN RAND ADDVALUE DROP
+    %> FOR
+    $gts
+%> FOR
+</warpview-tile>
 ```
-- **data**: data to be displayed as a GTS list.
-
-## Option format
-
-```json
-{
-  "gridLineColor": "#ffee77"
-  }
-```
-
-- **gridLineColor**: Grid line color and axis labels color. Default: #8e8e8e
