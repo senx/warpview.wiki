@@ -1,26 +1,46 @@
-# Pie, doughnut an gauge chart
+# Pie, donut
+
+    type = pie
+
+![pie](assets/pie.png)
+
+    type = donut
+
+![donut](assets/donut.png)
 
 ## CSS vars
 
-- --warp-view-chart-width : Width
-- --warp-view-chart-height : Height
-- --warp-view-font-color : Title font color
+- Tooltip
+    - --warp-view-chart-legend-bg
+    - --warp-view-chart-legend-color
+- Size
+    - --warp-view-chart-width
+    - --warp-view-chart-height
 
 ## Specific attributes
 [See common attributes](common-attributes)
 
-| Name | Type | Default | Description |
-|------|------|---------|-------------|
-
 ## Events
 [See common events](common-events)
 
-| Name | Type | Description |
-|------|------|-------------|
 
 ## Data format
 
-[GTS](gts-format), GTS array or [complex data](complex-data).
+[GTS](gts-format), GTS array, [complex data](complex-data) or specific format for data:
+
+```json
+[
+    {
+        "key":"serie0",
+        "value":0.5018233101070095
+    },
+    {
+        "key":"serie1",
+        "value":0.3114082214643945
+    },
+    ...
+]
+```
 
 ## Specific complex data params
 

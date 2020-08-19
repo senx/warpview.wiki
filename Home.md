@@ -48,7 +48,7 @@ This a collection of charting [web components](https://fr.wikipedia.org/wiki/Com
     - step-before
     - area
     - scatter
-- pie
+- [pie](warp-view-pie)
     - pie
     - donut
 - polar
@@ -60,8 +60,8 @@ This a collection of charting [web components](https://fr.wikipedia.org/wiki/Com
 - [datagrid](warp-view-datagrid)
 - [display](warp-view-display)
 - [drilldown](warp-view-drilldown)
-- image
-- map
+- [image](warp-view-image)
+- [map](warp-view-map)
 - [gauge](warp-view-gauge)
     - gauge
     - bullet
