@@ -30,8 +30,8 @@
 - [pie](warp-view-pie)
     - pie
     - donut
-- polar
-- radar
+- [polar](warp-view-polar)
+- [radar](warp-view-radar)
 - [bar](warp-view-bar)
 - [bubble](warp-view-bubble)
 - [annotation](warp-view-annotation)
