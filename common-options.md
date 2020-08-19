@@ -44,7 +44,7 @@
 - [gauge](warp-view-gauge)
     - gauge
     - bullet
-- plot
+- [plot](warp-view-plot)
 - [box](warp-view-box)
     - box
     - box-date

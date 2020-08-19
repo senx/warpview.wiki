@@ -65,7 +65,7 @@ This a collection of charting [web components](https://fr.wikipedia.org/wiki/Com
 - [gauge](warp-view-gauge)
     - gauge
     - bullet
-- plot
+- [plot](warp-view-plot)
 - [box](warp-view-box)
     - box
     - box-date
