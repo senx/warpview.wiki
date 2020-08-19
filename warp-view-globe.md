@@ -31,3 +31,22 @@
 
 ## Specific options and globalParams
 [See common options](options)
+
+
+## Sample
+
+```html
+<warpview-tile
+          url="https://warp.senx.io/api/v0/exec"
+          responsive="true"
+          type="globe">
+0 2 <% 'j' STORE
+    NEWGTS 'serie' $j TOSTRING + RENAME 'gts' STORE
+    0 10 <%
+        'i' STORE
+        $gts NOW $i STU * + RAND 100 * RAND 100 * RAND 10 * RAND ADDVALUE DROP
+    %> FOR
+    $gts
+%> FOR
+</warpview-tile>
+```

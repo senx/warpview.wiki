@@ -1,8 +1,8 @@
 # GTS Tree view
 
-    type = globe
+    type = gts-tree
 
-![globe](assets/globe.png)
+![gts-tree](assets/gts-tree.png)
 
 
 ## CSS vars
@@ -16,12 +16,8 @@
 - --gts-tree-collapsed-icon : Icon for the collapsed state of the stack level
 
 
-
 ## Specific attributes
 [See common attributes](common-attributes)
-
-| Name | Type | Default | Description |
-|------|------|---------|-------------|
 
 ## Events
 [See common events](common-events)
@@ -29,61 +25,6 @@
 | Name | Type | Description |
 |------|------|-------------|
 | warpViewSelectedGTS | `any` |  Selected chip |
-
-## Data format
-
-[GTS](gts-format), GTS array or [complex data](complex-data).
-
-## Specific complex data params
-
-| Name | Type | Description |
-|------|------|-------------|
-| datasetColor | `string` | Color of the trace |
-
-## Specific options and globalParams
-[See common options](options)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Attributes
-
-| Name | Type | Default | Description |
-|------|------|---------|-------------|
-| data | `object` | | Serialized JSON representation of data to display |
-
-## Data format
-
-
-```json
-{
-  "data": [{
-    "c": "class.name", 
-    "l": { "label1": "label value"},  
-    "a": { "attribute1": "attribute value"},
-    "v" : [[0,0,0,true], [0,"a"]]
-   }]
-}
-```
-- **data**: data to be displayed as a GTS list.
-
-## Events
-
-### warp-viewSelectedGTS
 
 Emit selected GTS.
 
@@ -98,5 +39,30 @@ Emit selected GTS.
   },
   "label": "class.name{label1=label value}"
 }
+```
 
-``` 
+## Data format
+
+[GTS](gts-format), GTS array or [complex data](complex-data).
+
+## Specific complex data params
+
+| Name | Type | Description |
+|------|------|-------------|
+| datasetColor | `string` | Color of the trace |
+
+## Specific options and globalParams
+[See common options](options)
+
+## Sample
+
+```html
+<warpview-tile
+          url="https://warp.senx.io/api/v0/exec"
+          responsive="true"
+          type="gts-tree">
+0 2 <% 'j' STORE
+    NEWGTS 'serie' $j TOSTRING + RENAME NOW NaN NaN NaN RAND ADDVALUE
+%> FOR
+</warpview-tile>
+```

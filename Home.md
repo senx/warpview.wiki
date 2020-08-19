@@ -4,17 +4,11 @@ This a collection of charting [web components](https://fr.wikipedia.org/wiki/Com
 
 ![Warp 10](https://blog.senx.io/wp-content/uploads/2018/10/warp10bySenx.png)
 
-- [licence Apache 2](./LICENSE.md)
-- [Contribute](./CONTRIBUTING.md)
-
 ## Getting started
 
     npm i @senx/warpview --save
     
     yarn add @senx/warpview
-
-
-
 
 ## Usage
 
