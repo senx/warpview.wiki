@@ -15,5 +15,5 @@
 ## Usage
 
 ```html
-<warp-view-spinner />
+<warp-view-spinner message="Spinner sample" />
 ```
