@@ -6,6 +6,55 @@
 - --warp-view-chart-height : Height
 - --warp-view-font-color : Title font color
 
+## Specific attributes
+[See common attributes](common-attributes)
+
+| Name | Type | Default | Description |
+|------|------|---------|-------------|
+
+## Events
+[See common events](common-events)
+
+| Name | Type | Description |
+|------|------|-------------|
+
+## Data format
+
+[GTS](gts-format), GTS array or [complex data](complex-data).
+
+## Specific complex data params
+
+| Name | Type | Description |
+|------|------|-------------|
+| datasetColor | `string` | Color of the trace |
+
+## Specific options and globalParams
+[See common options](options)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Attributes
 
 | Name | Type | Default | Description |

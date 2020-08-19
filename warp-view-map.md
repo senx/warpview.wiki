@@ -1,5 +1,94 @@
 # warp-view-map
 
+
+## Specific attributes
+[See common attributes](common-attributes)
+
+| Name | Type | Default | Description |
+|------|------|---------|-------------|
+
+## Events
+[See common events](common-events)
+
+| Name | Type | Description |
+|------|------|-------------|
+
+## Data format
+
+[GTS](gts-format), GTS array or [complex data](complex-data).
+
+## Specific complex data params
+
+| Name | Type | Description |
+|------|------|-------------|
+| borderColor | `string` | Border color of the markers |
+| key | `string` | Override the computed label |
+| minColor | `string` | Minimum color of wheighted dots |
+| maxColor | `string` | Maximum color of wheighted dots |
+| startColor | `string` | Starting color of wheighted dots |
+| endColor | `string` | Ending color of wheighted dots |
+| numColorSteps | `number` | Number of steps to compute the grdient of wheighted dots |
+| properties | `map` | Additional key/value properties map to add to popups |
+
+## Specific options and globalParams
+[See common options](options)
+
+| Name | Type | Default | Description |
+|------|------|---------|-------------|
+| timeMode | `string` | 'date' | date, timestamp |
+| minColor | `string` | | Minimum color of wheighted dots |
+| maxColor | `string` | | Maximum color of wheighted dots |
+| numColorSteps | `number` | 5 | Number of steps to compute the grdient of wheighted dots |
+| map |  `object` | {} | Specific map object described below |
+
+### Map object
+
+| Name | Type | Default | Description | Comment |
+|------|------|---------|-------------| ------- |
+| tiles | `string[]` | [] | List of Tile server urls | |
+| heatRadius | `number` | 25 | Radius of heat-point | Not tested |
+| heatBlur | `number` | 15 | Amount of blur | Not tested |
+| heatOpacity | `number` | 0.5 | Opacity of heat-point | Not tested |
+| heatControls | `boolean` | false | Display controls to modify heat radius, blur and opacity | Not tested |
+| mapType | `string` | 'DEFAULT' | Backgrount tile server to use, accepted values are: NONE, DEFAULT, HOT, TOPO, TOPO2, SURFER, HYDRA, HYDRA2, TONER, TONER_LITE, TERRAIN, ESRI, SATELLITE, OCEANS, GRAY, GRAYSCALE, WATERCOLOR, CARTODB, CARTODB_DARK | |
+| startLat | `number` | | Initial latitude | |
+| startLong | `number` | | Initial longitude | |
+| startZoom | `number` | | Initial zoom | |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Warp-view-map is a [StencilJs](https://stenciljs.com/) web-component based on [Leaflet](https://leafletjs.com/).
 Map pins are from [MapBox](https://www.mapbox.com/maki-icons/) and heatmap plugin module is [Leaflet.heat](https://github.com/Vivien-/types-leaflet-heat).
 

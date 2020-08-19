@@ -1,5 +1,10 @@
 # GTS Tree view
 
+    type = globe
+
+![globe](assets/globe.png)
+
+
 ## CSS vars
  
 - --gts-classname-font-color : Font color for class name
@@ -9,6 +14,51 @@
 - --gts-stack-font-color : Font color for the stack level label
 - --gts-tree-expanded-icon : Icon for the expanded state of the stack level
 - --gts-tree-collapsed-icon : Icon for the collapsed state of the stack level
+
+
+
+## Specific attributes
+[See common attributes](common-attributes)
+
+| Name | Type | Default | Description |
+|------|------|---------|-------------|
+
+## Events
+[See common events](common-events)
+
+| Name | Type | Description |
+|------|------|-------------|
+| warpViewSelectedGTS | `any` |  Selected chip |
+
+## Data format
+
+[GTS](gts-format), GTS array or [complex data](complex-data).
+
+## Specific complex data params
+
+| Name | Type | Description |
+|------|------|-------------|
+| datasetColor | `string` | Color of the trace |
+
+## Specific options and globalParams
+[See common options](options)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Attributes
 

@@ -1,81 +1,82 @@
-# Line chart component
+# Line chart 
 
-Displays a line chart
+
+    type = line
+
+![chart1](assets/chart1.png)
+
+    type = area
+
+![chart2](assets/chart2.png)
+
+    type = spline
+
+![chart3](assets/chart3.png)
+
+    type = step
+
+![chart4](assets/chart4.png)
+
+    type = scatter
+
+![chart5](assets/chart5.png)
+
 
 ## CSS vars
 
-- --warp-view-chart-width : Width
-- --warp-view-chart-height : Height
-- --warp-view-font-color : Title font color
-- --warp-view-chart-label-color : Chart labels font color
-- --warp-view-chart-legend-bg : Legend popup background color
-- --warp-view-chart-legend-color : Legend popup font color
+- Tooltip
+    - --warp-view-chart-legend-bg
+    - --warp-view-chart-legend-color
+- Size
+    - --warp-view-chart-width
+    - --warp-view-chart-height
+- Colors
+    - --warp-view-font-color
+    - --warp-view-chart-grid-color
 
 
-## Attributes
+## Specific attributes
+[See common attributes](common-attributes)
 
-| Name | Type | Default | Description |
-|------|------|---------|-------------|
-| type | `string` | 'line' | Possible values are: 'line', 'area', 'step' |
-| unit | `string` | '' | Unit used |
-| showLegend | `boolean` | true | Shows a legend |
-| standalone | `boolean` | false | If used with [warp-view-annotation](warp-view-annotation) |
-| responsive | `boolean` | false | Fit the parent space |
-| hiddenData | `string[]` | List of concatenated class names and labels to hide. (ie: `com.class.name{label=a,label=b}` |
-| options | `object` | | Serialized JSON representation of display options |
-| data | `object` | | Serialized JSON representation of data to display |
+## Events
+[See common events](common-events)
+
+| Name | Type | Description |
+|------|------|-------------|
+| pointHover | `{ x: number, y: number }` |  Emit mouse position |
+| boundsDidChange | `{ bounds: { min: number, max: number }, source: 'chart' }` |  Emit new time range after scroll/zoom in ms if timeMode is 'date', in us if timeMode is timestamp |
 
 ## Data format
 
+[GTS](gts-format), GTS array or [complex data](complex-data).
 
-```json
-{
-  "data": [{
-    "c": "class.name", 
-    "l": { "label1": "label value"},  
-    "a": { "attribute1": "attribute value"},
-    "v" : [[0,0,0,4], [0,2]]
-   }]
-}
-```
-- **data**: data to be displayed as a GTS list.
+## Specific complex data params
+[See common params](params)
 
-## Option format
+## Specific options and globalParams
+[See common options](options)
 
-```json
-{
-  "timeMode": "timestamp",
-  "gridLineColor": "#001155",
-  "showRangeSelector": false
-}
-```
+| Name | Type | Default | Description |
+|------|------|---------|-------------|
+| showRangeSelector | `boolean` | true | Display a time range selector |
+| timeMode | `string` | 'date' | date, timestamp |
+| showDots | `boolean` | false | Show dots on traces |
+| type | `string` | 'line' | Chart type, could be: 'line', 'spline', 'step', 'step-after', 'step-before', 'area', 'scatter' |
 
-- **time**: Scale either 'timestamp' or 'date', default is 'date' 
-- **gridLineColor**: Grid line color and axis labels color. Default: #8e8e8e
-- **showRangeSelector**: Show the range selector on the bottom of the chart, default is true
+## Sample
 
-## Events
-
-### pointHover
-
-Emit mouse position
-
-```json
-{
-  "x": 123,
-  "y": 456
-}
-```
-
-### boundsDidChange
-
-Emit the selected time range  
-
-```json
-{
-  "bounds": {
-    "min": 1234567898,
-    "max": 1234569000
-  }
-}     
+```html
+<warpview-tile
+          url="https://warp.senx.io/api/v0/exec"
+          responsive="true"
+          type="line">
+0 5 <% 'j' STORE
+    NEWGTS 'series' $j TOSTRING + RENAME 'gts' STORE
+    0 10 <%
+        'i' STORE
+        $gts NOW $i RAND + STU * - RAND RAND RAND 1000.0 * RAND  ADDVALUE DROP
+    %> FOR
+    $gts
+%> FOR
+</warpview-tile>
 ```

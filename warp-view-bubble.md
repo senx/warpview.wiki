@@ -1,45 +1,82 @@
-# Annotation chart component
+# Bubble chart
+
+    type = bubble
+
+![bubble](assets/bubble.png)
 
 ## CSS vars
 
-- --warp-view-chart-width : Width
-- --warp-view-chart-height : Height
-- --warp-view-font-color : Title font color
+- Tooltip
+    - --warp-view-chart-legend-bg
+    - --warp-view-chart-legend-color
+- Size
+    - --warp-view-chart-width
+    - --warp-view-chart-height
 
 
-## Attributes
+## Specific attributes
+[See common attributes](common-attributes)
 
-| Name | Type | Default | Description |
-|------|------|---------|-------------|
-| unit | `string` | '' | Unit used |
-| showLegend | `boolean` | true | Shows a legend |
-| responsive | `boolean` | false | Fit the parent space |
-| width | `string` | '' | Fixed width |
-| height | `string` | '' | Fixed height |
-| options | `object` | | Serialized JSON representation of display options |
-| data | `object` | | Serialized JSON representation of data to display |
+## Events
+[See common events](common-events)
 
 ## Data format
 
+[See complex data](complex-data).
+
+Specificic data format:
 
 ```json
-{
-  "data": [{
-    "c": "class.name", 
-    "l": { "label1": "label value"},  
-    "a": { "attribute1": "attribute value"},
-    "v" : [[0,0,0,4], [0,2]]
-   }]
-}
-```
-- **data**: data to be displayed as a GTS list.
-
-## Option format
-
-```json
-{
-  "gridLineColor": "#ffee77"
-}
+[
+  {
+    "key 1": [ [ x y size ], [ x y size ], ... ]
+  },
+  {
+    "key 2": [ [ x y size ], [ x y size ], ... ]
+  },
+  ...
+]
 ```
 
-- **gridLineColor**: Grid line color and axis labels color. Default: #8e8e8e
+## Specific complex data params
+[See common params](params)
+
+## Specific options and globalParams
+[See common options](options)
+
+| Name | Type | Default | Description |
+|------|------|---------|-------------|
+| timeMode | `string` | 'date' | date, timestamp |
+
+## Sample
+
+```html
+<warpview-tile
+          url="https://warp.senx.io/api/v0/exec"
+          responsive="true"
+          type="bubble">
+0 2 <% 'j' STORE
+    NEWGTS 'serie' $j TOSTRING + RENAME 'gts' STORE
+    0 10 <%
+        'i' STORE
+        $gts NOW $i STU * + NaN NaN NaN RAND ADDVALUE DROP
+    %> FOR
+    $gts
+%> FOR 3 ->LIST 'data' STORE
+{ $data <% 
+    'gts' STORE 
+    $gts VALUES 'val' STORE
+    $gts NAME 
+    $gts TICKS <%
+        'i' STORE
+        't' STORE 
+        [ 
+          $val $i GET // x
+          $t          // y
+          RAND 100 *  // size
+        ]
+      %> LMAP 
+  %> FOREACH
+}
+</warpview-tile>
+```

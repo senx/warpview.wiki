@@ -20,6 +20,49 @@ Example :
 - --warp-view-tile-height : Height
 - --warp-view-tile-width : Width
 
+
+## Specific attributes
+[See common attributes](common-attributes)
+
+| Name | Type | Default | Description |
+|------|------|---------|-------------|
+
+## Events
+[See common events](common-events)
+
+| Name | Type | Description |
+|------|------|-------------|
+
+## Data format
+
+[GTS](gts-format), GTS array or [complex data](complex-data).
+
+## Specific complex data params
+[See common params](params)
+
+## Specific options and globalParams
+[See common options](options)
+
+| Name | Type | Default | Description |
+|------|------|---------|-------------|
+| autoRefresh | `number` | -1 | Interval in seconds to execute again the WarpScript. Use -1 to disable it |
+| showErrors | `boolean` | true | Display error messages |
+| showStatus | `boolean` | true | Display execution status |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Attributes
 
 | Name | Type | Default | Description |

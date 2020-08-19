@@ -27,14 +27,8 @@ Displays Base64 image
 ```
 - **data**: Base 64 image to be displayed (could be array of) 
 
-## Option format
+## Specific options and globalParams
 
-```json
-{
-  "bgColor": "#ffee77",
-  "fontColor": "#994477"
-}
-```
-
-- **bgColor**: Background color (Default: transparent) 
-- **fontColor**: Font color for title, unit and value
+| Name | Type | Default | Description |
+|------|------|---------|-------------|
+| bgColor | `string` | 'transparent' | Background color |

@@ -1,62 +1,75 @@
-# Annotation chart component
+# Annotation chart
+
+    type = annotation
+
+Collapsed version: 
+![annotation](assets/annotation.png)
+
+Expanded version:
+![annotation2](assets/annotation2.png)
 
 ## CSS vars
 
-- --warp-view-chart-width : Width
-- --warp-view-chart-height : Height
-- --warp-view-font-color : Title font color
-
+- Tooltip
+  - --warp-view-chart-legend-bg
+  - --warp-view-chart-legend-color
+  - --gts-classname-font-color
+  - --gts-labelname-font-color
+  - --gts-attrname-font-color
+  - --gts-separator-font-color
+  - --gts-labelvalue-font-color
+  - --gts-attrvalue-font-color
+- Size
+  - --warp-view-chart-width
+  - --warp-view-chart-height
+- Colors
+  - --warp-view-font-color
+  - --warp-view-chart-grid-color
+  - --warp-view-annotationtooltip-font-color
+  - --warp-view-annotationtooltip-value-font-color
 
 ## Attributes
+[See common attributes](common-attributes)
 
-| Name | Type | Default | Description |
-|------|------|---------|-------------|
-| timeMin | `number` | | Minimum in the time range |
-| timeMax | `number` | | Maximum in the time range |
-| showLegend | `boolean` | true | Shows a legend |
-| responsive | `boolean` | false | Fit the parent space |
-| hiddenData | `string[]` | List of concatenated class names and labels to hide. (ie: `com.class.name{label=a,label=b}` |
-| width | `string` | '' | Fixed width |
-| height | `string` | '' | Fixed height |
-| options | `object` | | Serialized JSON representation of display options |
-| data | `object` | | Serialized JSON representation of data to display |
+
+## Events
+[See common events](common-events)
+
+| Name | Type | Description |
+|------|------|-------------|
+| pointHover | `{ x: number, y: number }` |  Emit mouse position |
+| boundsDidChange | `{ bounds: { min: number, max: number }, source: 'annotation' }` |  Emit new time range after scroll/zoom in ms if timeMode is 'date', in us if timeMode is timestamp |
 
 ## Data format
 
+[GTS](gts-format), GTS array or [complex data](complex-data).
 
-```json
-{
-  "data": [{
-    "c": "class.name", 
-    "l": { "label1": "label value"},  
-    "a": { "attribute1": "attribute value"},
-    "v" : [[0,0,0,true], [0,"a"]]
-   }]
-}
-```
-- **data**: data to be displayed as a GTS list.
+## Complex data params
+[See common params](params)
 
-## Option format
+## Options and globalParams
+[See common options](options)
 
-```json
-{
-  "gridLineColor": "#ffee77",
-  "timeMode" : "date"
-}
-```
+| Name | Type | Default | Description |
+|------|------|---------|-------------|
+| showRangeSelector | `boolean` | true | Display a time range selector |
+| timeMode | `string` | 'date' | date, timestamp |
 
-- **gridLineColor**: Grid line color and axis labels color. Default: #8e8e8e
-- **timeMode**: Scale either 'timestamp' or 'date', default is 'date' 
 
-## Events
+## Sample
 
-### pointHover
-
-Emit mouse position
-
-```json
-{
-  "x": 123,
-  "y": 456
-}
+```html
+<warpview-tile
+          url="https://warp.senx.io/api/v0/exec"
+          responsive="true"
+          type="aannotation">
+0 5 <% 'j' STORE
+    NEWGTS 'series' $j TOSTRING + RENAME 'gts' STORE
+    0 10 <%
+        'i' STORE
+        $gts NOW $i RAND + STU * - RAND RAND RAND 1000.0 * T  ADDVALUE DROP
+    %> FOR
+    $gts
+%> FOR
+</warpview-tile>
 ```

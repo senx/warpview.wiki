@@ -1,41 +1,68 @@
 # Display component
 
-Displays alphanumeric value
+    type = display
+
+![display](assets/display.png)
+
+Displays alphanumeric value, a date or a duration
 
 ## CSS vars
- 
-- --warp-view-chart-width : Width
-- --warp-view-chart-height : Height
-- --warp-view-font-color : Font color (title and value)
 
-## Attributes
+- Size
+    - --warp-view-chart-width
+    - --warp-view-chart-height
+- Colors
+    - --warp-view-font-color
 
-| Name | Type | Default | Description |
-|------|------|---------|-------------|
-| unit | `string` | '' | Unit used |
-| responsive | `boolean` | false | Fit the parent space |
-| width | `string` | '' | Fixed width |
-| height | `string` | '' | Fixed height |
-| options | `object` | | Serialized JSON representation of display options |
-| data | `object` | | Serialized JSON representation of data to display |
+
+## Events
+[See common events](common-events)
 
 ## Data format
 
-```json
-{
-  "data": 42
-}
+[GTS](gts-format), GTS array or [complex data](complex-data).
+
+## Specific complex data params
+[See common params](params)
+
+## Specific options and globalParams
+[See common options](options)
+
+| Name | Type | Default | Description |
+|------|------|---------|-------------|
+| timeMode | `string` | 'date' | date, duration or custom |
+| bgColor | `string` | | Background color |
+| fontColor | `string` | | Font color |
+
+## Samples
+
+### Duration
+
+```html
+<warpview-tile
+          url="https://warp.senx.io/api/v0/exec"
+          responsive="true"
+          type="display">
+{ 'data' NOW 5 s - 'globalParams' { 'timeMode' 'duration' } }
+</warpview-tile>
 ```
-- **data**: data to be displayed
+### Date
 
-## Option format
-
-```json
-{
-  "bgColor": "#ffee77",
-  "fontColor": "#994477"
-}
+```html
+<warpview-tile
+          url="https://warp.senx.io/api/v0/exec"
+          responsive="true"
+          type="display">
+{ 'data' NOW 'globalParams' { 'timeMode' 'date' } }
+</warpview-tile>
 ```
+### Custom
 
-- **bgColor**: Background color (Default: transparent) 
-- **fontColor**: Font color for title, unit and value
+```html
+<warpview-tile
+          url="https://warp.senx.io/api/v0/exec"
+          responsive="true" unit="°C"
+          type="display">
+{ 'data' 42  'globalParams' { 'timeMode' 'custom' } }
+</warpview-tile>
+```

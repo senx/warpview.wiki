@@ -12,20 +12,9 @@ This a collection of charting [web components](https://fr.wikipedia.org/wiki/Com
     npm i @senx/warpview --save
     
     yarn add @senx/warpview
-    
-    bower install senx-warpview --save
 
-```html
-<html>
-<head>
-  <title>Test</title>
-  <script src="node_modules/@senx/warpview/dist/warpview.js"></script>
-</head>
-<body>
-  <warp-view-spinner />
-</body>
-</html>
-```
+
+
 
 ## Usage
 
@@ -33,31 +22,61 @@ This a collection of charting [web components](https://fr.wikipedia.org/wiki/Com
 <html>
 <head>
   <title>Test</title>
-  <script src="warpview.js"></script>
+ 
 </head>
 <body>
   <warp-view-spinner />
+  
+  <div style="width: 100%; height: 800px;">
+    <warp-view-tile url="https:/warp10-backend/api/v0/exec" responsive="true" showLegend="false"
+      chart-title="">
+    
+      // WARPSCRIPT
+      
+    </warp-view-tile>
+  </div>
+  <script src="https://unpkg.com/@senx/warpview/dist/warpview/elements/warpview-elements.js"></script>
 </body>
 </html>
 ```
 
 ## Components
 
-- [WarpScript Tile](warp-view-tile)
-- [Map](warp-view-map)
-- [Line chart](warp-view-chart)
-- [Bar chart](warp-view-bar)
-- [Bubble chart](warp-view-bubble)
-- [Polar chart](warp-view-polar)
-- [Radar chart](warp-view-radar)
-- [Pie, gauge and doughnut](warp-view-pie)
-- [Scatter chart](warp-view-scatter)
-- [Annotation chart](warp-view-annotation)
-- [Display](warp-view-display)
-- [Image](warp-view-image)
-- [GTS Tree view](warp-view-gts-tree)
-- [Spinner](warp-view-spinner)
-- [Toggle](warp-view-toggle)
+- [line3d](warp-view-3d-line)
+- spectrum
+    - histogram2dcontour
+    - histogram2d
+- [chart](warp-view-chart)
+    - line
+    - spline
+    - step
+    - step-after
+    - step-before
+    - area
+    - scatter
+- pie
+    - pie
+    - donut
+- polar
+- radar
+- [bar](warp-view-bar)
+- [bubble](warp-view-bubble)
+- [annotation](warp-view-annotation)
+- [gts-tree](warp-view-gts-tree)
+- [datagrid](warp-view-datagrid)
+- [display](warp-view-display)
+- [drilldown](warp-view-drilldown)
+- image
+- map
+- [gauge](warp-view-gauge)
+    - gauge
+    - bullet
+- plot
+- [box](warp-view-box)
+    - box
+    - box-date
+- [globe](warp-view-event-globe)
+- [drops](warp-view-event-drops)
 
 
 ## Integrations
