@@ -2,7 +2,7 @@
 
 This a collection of charting [web components](https://fr.wikipedia.org/wiki/Composants_web) dedicated to [Warp 10™](https://www.warp10.io)
 
-![Warp 10](https://blog.senx.io/wp-content/uploads/2018/10/warp10bySenx.png)
+![WarpView](assets/warpView.png)
 
 ## Getting started
 
@@ -29,59 +29,142 @@ This a collection of charting [web components](https://fr.wikipedia.org/wiki/Com
       
     </warp-view-tile>
   </div>
-  <script src="https://unpkg.com/@senx/warpview/dist/warpview/elements/warpview-elements.js"></script>
+  <script src="https://unpkg.com/@senx/warpview/warpview/elements/warpview-elements.js"></script>
 </body>
 </html>
 ```
 
 ## Components
 
+The main component is [tile](warp-view-tile)
+
 ### Utilities
 
 - [spinner](warp-view-spinner)
+- [toggle](warp-view-toggle) 
 
 ### Charts types
 
-- [line3d](warp-view-3d-line)
-- [spectrum](warp-view-spectrum)
-    - histogram2dcontour
-    - histogram2d
-- [chart](warp-view-chart)
-    - line
-    - spline
-    - step
-    - step-after
-    - step-before
-    - area
-    - scatter
-- [pie](warp-view-pie)
-    - pie
-    - donut
-- [polar](warp-view-polar)
-- [radar](warp-view-radar)
-- [bar](warp-view-bar)
-- [bubble](warp-view-bubble)
-- [annotation](warp-view-annotation)
-- [gts-tree](warp-view-gts-tree)
-- [datagrid](warp-view-datagrid)
-- [display](warp-view-display)
-- [drilldown](warp-view-drilldown)
-- [image](warp-view-image)
-- [map](warp-view-map)
-- [gauge](warp-view-gauge)
-    - gauge
-    - bullet
-- [plot](warp-view-plot)
-- [box](warp-view-box)
-    - box
-    - box-date
-- [globe](warp-view-event-globe)
-- [drops](warp-view-event-drops)
+<style>
+  td img {
+    border: solid 1px #c0c0c0;
+  }
+  td {
+    vertical-align: top;
+    width: 20%;
+  }
+</style>
 
-
-## Integrations
-
-[See here](https://stenciljs.com/docs/framework-integration)
+<table>
+  <tr>
+    <td align="center">
+      <img src="assets/mini/3dline.png" width=100px height=100px >
+      <br>
+      <a href="warp-view-3d-line">3D lines</a>
+    </td>
+    <td align="center">
+      <img src="assets/mini/annotation.png" width=100px height=100px >
+      <br>
+      <a href="warp-view-annotation">Annotation</a>
+    </td>
+    <td align="center">
+      <img src="assets/mini/bar.png" width=100px height=100px >
+      <br>
+      <a href="warp-view-bar">Bar (horizontal, vertical, stacked)</a>
+    </td>
+    <td align="center">
+      <img src="assets/mini/box.png" width=100px height=100px >
+      <br>
+      <a href="warp-view-box">Box</a>
+    </td>
+    <td align="center">
+      <img src="assets/mini/bubble.png" width=100px height=100px >
+      <br>
+      <a href="warp-view-bubble">Bubble chart</a>
+    </td>
+   </tr> 
+  <tr>
+    <td align="center">
+      <img src="assets/mini/chart.png" width=100px height=100px >
+      <br>
+      <a href="warp-view-chart">Charts and area </a>
+    </td>
+    <td align="center">
+      <img src="assets/mini/datagrid.png" width=100px height=100px >
+      <br>
+      <a href="warp-view-datagrid">Data grid</a>
+    </td>
+    <td align="center">
+      <img src="assets/mini/display.png" width=100px height=100px >
+      <br>
+      <a href="warp-view-display">Text and date display</a>
+    </td>
+    <td align="center">
+      <img src="assets/mini/drilldown.png" width=100px height=100px >
+      <br>
+      <a href="warp-view-drilldown">Calendar heatmap</a>
+    </td>
+    <td align="center">
+      <img src="assets/mini/drops.png" width=100px height=100px >
+      <br>
+      <a href="warp-view-drops">Drops</a>
+    </td>
+   </tr> 
+  <tr>
+    <td align="center">
+      <img src="assets/mini/gauge.png" width=100px height=100px >
+      <br>
+      <a href="warp-view-gauge">Gauges</a>
+    </td>
+    <td align="center">
+      <img src="assets/mini/globe.png" width=100px height=100px >
+      <br>
+      <a href="warp-view-globe">3D globe<a>
+    </td>
+    <td align="center">
+      <img src="assets/mini/gts-tree.png" width=100px height=100px >
+      <br>
+      <a href="warp-view-gts-tree">GTS tree</a>
+    </td>
+    <td align="center">
+      <img src="assets/mini/image.png" width=100px height=100px >
+      <br>
+      <a href="warp-view-image">Image</a>
+    </td>
+    <td align="center">
+      <img src="assets/mini/map.png" width=100px height=100px >
+      <br>
+      <a href="warp-view-map">Map</a>
+    </td>
+   </tr> 
+  <tr>
+    <td align="center">
+      <img src="assets/mini/pie.png" width=100px height=100px >
+      <br>
+      <a href="warp-view-pie">Pie and donut</a>
+    </td>
+    <td align="center">
+      <img src="assets/mini/plot.png" width=100px height=100px >
+      <br>
+      <a href="warp-view-plot">Multi chart plot<a>
+    </td>
+    <td align="center">
+      <img src="assets/mini/polar.png" width=100px height=100px >
+      <br>
+      <a href="warp-view-polar">polar chart</a>
+    </td>
+    <td align="center">
+      <img src="assets/mini/radar.png" width=100px height=100px >
+      <br>
+      <a href="warp-view-radar">Radar chart</a>
+    </td>
+    <td align="center">
+      <img src="assets/mini/spectrum.png" width=100px height=100px >
+      <br>
+      <a href="warp-view-spectrum">Histogram</a>
+    </td>
+   </tr> 
+</table>
 
 ## About
 

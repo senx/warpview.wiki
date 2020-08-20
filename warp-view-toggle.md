@@ -1,4 +1,4 @@
-# Toggle between date and timestamp
+# Toggle
 
 ## CSS vars
  
@@ -21,11 +21,8 @@
 
 
 ## Events
+[See common events](common-events)
 
-### stateChange
-
-Emits the state of the toggle
-
-```json
-{ "state": true }
-``` 
+| Name | Type | Description |
+|------|------|-------------|
+| stateChange | `any`, ie: `{ "state": true }` |  Emits the state of the toggle |
