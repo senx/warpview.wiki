@@ -45,15 +45,7 @@ The main component is [tile](warp-view-tile)
 
 ### Charts types
 
-<style>
-  td img {
-    border: solid 1px #c0c0c0;
-  }
-  td {
-    vertical-align: top;
-    width: 20%;
-  }
-</style>
+
 
 <table>
   <tr>
