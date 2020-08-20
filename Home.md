@@ -153,7 +153,7 @@ The main component is [tile](warp-view-tile)
     <td align="center">
       <img src="assets/mini/spectrum.png" width=100px height=100px >
       <br>
-      <a href="warp-view-spectrum">Histogram</a>
+      <a href="warp-view-spectrum">Spectrum</a>
     </td>
    </tr> 
 </table>

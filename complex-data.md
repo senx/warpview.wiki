@@ -1,4 +1,4 @@
-# Complex data JSON format
+# Complex data JSON format
 
 ## Attributes
 
