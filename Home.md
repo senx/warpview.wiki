@@ -50,66 +50,66 @@ The main component is [tile](warp-view-tile)
 <table>
   <tr>
     <td align="center">
-      <img src="assets/mini/3dline.png" width=100px height=100px >
+      <img src="assets/pictos_warpview_200-01.png" width=100px height=100px >
       <br>
       <a href="warp-view-3d-line">3D lines</a>
     </td>
     <td align="center">
-      <img src="assets/mini/annotation.png" width=100px height=100px >
+      <img src="assets/pictos_warpview_200-20.png" width=100px height=100px >
       <br>
       <a href="warp-view-annotation">Annotation</a>
     </td>
     <td align="center">
-      <img src="assets/mini/bar.png" width=100px height=100px >
+      <img src="assets/pictos_warpview_200-02.png" width=100px height=100px >
       <br>
       <a href="warp-view-bar">Bar (horizontal, vertical, stacked)</a>
     </td>
     <td align="center">
-      <img src="assets/mini/box.png" width=100px height=100px >
+      <img src="assets/pictos_warpview_200-03.png" width=100px height=100px >
       <br>
       <a href="warp-view-box">Box</a>
     </td>
     <td align="center">
-      <img src="assets/mini/bubble.png" width=100px height=100px >
+      <img src="assets/pictos_warpview_200-04.png" width=100px height=100px >
       <br>
       <a href="warp-view-bubble">Bubble chart</a>
     </td>
    </tr> 
   <tr>
     <td align="center">
-      <img src="assets/mini/chart.png" width=100px height=100px >
+      <img src="assets/pictos_warpview_200-05.png" width=100px height=100px >
       <br>
       <a href="warp-view-chart">Charts and area </a>
     </td>
     <td align="center">
-      <img src="assets/mini/datagrid.png" width=100px height=100px >
+      <img src="assets/pictos_warpview_200-07.png" width=100px height=100px >
       <br>
       <a href="warp-view-datagrid">Data grid</a>
     </td>
     <td align="center">
-      <img src="assets/mini/display.png" width=100px height=100px >
+      <img src="assets/pictos_warpview_200-08.png" width=100px height=100px >
       <br>
       <a href="warp-view-display">Text and date display</a>
     </td>
     <td align="center">
-      <img src="assets/mini/drilldown.png" width=100px height=100px >
+      <img src="assets/pictos_warpview_200-09.png" width=100px height=100px >
       <br>
       <a href="warp-view-drilldown">Calendar heatmap</a>
     </td>
     <td align="center">
-      <img src="assets/mini/drops.png" width=100px height=100px >
+      <img src="assets/pictos_warpview_200-10.png" width=100px height=100px >
       <br>
       <a href="warp-view-drops">Drops</a>
     </td>
    </tr> 
   <tr>
     <td align="center">
-      <img src="assets/mini/gauge.png" width=100px height=100px >
+      <img src="assets/pictos_warpview_200-11.png" width=100px height=100px >
       <br>
       <a href="warp-view-gauge">Gauges</a>
     </td>
     <td align="center">
-      <img src="assets/mini/globe.png" width=100px height=100px >
+      <img src="assets/pictos_warpview_200-13.png" width=100px height=100px >
       <br>
       <a href="warp-view-globe">3D globe<a>
     </td>
@@ -119,19 +119,19 @@ The main component is [tile](warp-view-tile)
       <a href="warp-view-gts-tree">GTS tree</a>
     </td>
     <td align="center">
-      <img src="assets/mini/image.png" width=100px height=100px >
+      <img src="assets/pictos_warpview_200-14.png" width=100px height=100px >
       <br>
       <a href="warp-view-image">Image</a>
     </td>
     <td align="center">
-      <img src="assets/mini/map.png" width=100px height=100px >
+      <img src="assets/pictos_warpview_200-15.png" width=100px height=100px >
       <br>
       <a href="warp-view-map">Map</a>
     </td>
    </tr> 
   <tr>
     <td align="center">
-      <img src="assets/mini/pie.png" width=100px height=100px >
+      <img src="assets/pictos_warpview_200-16.png" width=100px height=100px >
       <br>
       <a href="warp-view-pie">Pie and donut</a>
     </td>
@@ -141,17 +141,17 @@ The main component is [tile](warp-view-tile)
       <a href="warp-view-plot">Multi chart plot<a>
     </td>
     <td align="center">
-      <img src="assets/mini/polar.png" width=100px height=100px >
+      <img src="assets/pictos_warpview_200-17.png" width=100px height=100px >
       <br>
       <a href="warp-view-polar">polar chart</a>
     </td>
     <td align="center">
-      <img src="assets/mini/radar.png" width=100px height=100px >
+      <img src="assets/pictos_warpview_200-18.png" width=100px height=100px >
       <br>
       <a href="warp-view-radar">Radar chart</a>
     </td>
     <td align="center">
-      <img src="assets/mini/spectrum.png" width=100px height=100px >
+      <img src="assets/pictos_warpview_200-19.png" width=100px height=100px >
       <br>
       <a href="warp-view-spectrum">Spectrum</a>
     </td>
