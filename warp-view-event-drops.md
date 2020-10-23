@@ -26,7 +26,7 @@
 ## Specific complex data params
 
 ## Specific options and globalParams
-[See common options](options)
+[See common options](common-options)
 
 | Name | Type | Default | Description |
 |------|------|---------|-------------|

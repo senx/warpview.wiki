@@ -42,7 +42,7 @@ See:
 [GTS](gts-format), GTS array or [complex data](complex-data).
 
 ## Specific complex data params
-[See common params](params)
+[See common params](common-params)
 
 See:
 - [chart](warp-view-chart)
@@ -51,7 +51,7 @@ See:
 - [gts-tree](warp-view-gts-tree)
 
 ## Specific options and globalParams
-[See common options](options)
+[See common options](common-options)
 
 | Name | Type | Default | Description |
 |------|------|---------|-------------|

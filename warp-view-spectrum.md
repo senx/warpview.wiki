@@ -37,18 +37,18 @@
 | datasetColor | `string` | Color of the trace |
 
 ## Specific options and globalParams
-[See common options](options)
+[See common options](common-options)
 
 | Name | Type | Default | Description |
 |------|------|---------|-------------|
 | timeMode | `string` | 'date' | date, timestamp |
-| histo |  `object` | {} | Specific histo object described below |
+| histo |  `object` | {} | Specific histo object described below |
 
 ### Histo object
 
 | Name | Type | Default | Description |
 |------|------|---------|-------------|
-| histnorm | `string` | 'density' | Specifies the type of normalization used for this histogram trace. Accepted values are: 'percent', 'probability', 'density' and 'probability density'.  |
+| histnorm | `string` | 'density' | Specifies the type of normalization used for this histogram trace. Accepted values are: 'percent', 'probability', 'density' and 'probability density'.  |
 | histfunc | `string` | 'count' | Specifies the binning function used for this histogram trace. Accepted values are: 'count', 'sum', 'avg', 'min' and 'max'.  |
 
 

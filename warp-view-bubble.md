@@ -39,10 +39,10 @@ Specificic data format:
 ```
 
 ## Specific complex data params
-[See common params](params)
+[See common params](common-params)
 
 ## Specific options and globalParams
-[See common options](options)
+[See common options](common-options)
 
 | Name | Type | Default | Description |
 |------|------|---------|-------------|

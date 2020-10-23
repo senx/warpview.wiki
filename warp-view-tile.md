@@ -35,12 +35,12 @@ Execute WarpScript against a Warp 10 instance and display result according to a 
 Please refer to the format expected by the visualization.
 
 ## Specific complex data params
-[See common params](params) 
+[See common params](common-params) 
 
 Please refer to the specific parameters expected by the visualization.
 
 ## Specific options and globalParams
-[See common options](options)
+[See common options](common-options)
 
 Please refer to the specific options expected by the visualization.
 

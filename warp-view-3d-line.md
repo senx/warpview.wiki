@@ -30,10 +30,10 @@
 - z : elevation when available or value when lat/lon available, else 0
 
 ## Complex data params
-[See common params](params)
+[See common params](common-params)
 
 ## Otions and globalParams
-[See common options](options)
+[See common options](common-options)
 
 ## Sample
 

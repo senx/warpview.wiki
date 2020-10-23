@@ -39,7 +39,7 @@ Displays a calendar heat map
 | maxColor | `string` | Maximum color |
 
 ## Specific options and globalParams
-[See common options](options)
+[See common options](common-options)
 
 | Name | Type | Default | Description |
 |------|------|---------|-------------|
