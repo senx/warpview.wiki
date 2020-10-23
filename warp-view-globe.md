@@ -1,4 +1,4 @@
-# Gauge
+# Globe
 
     type = globe
 
