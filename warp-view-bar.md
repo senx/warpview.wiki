@@ -37,11 +37,11 @@ It could also be a specific format for custom data:
 
 ```json
 {
-  title: "Test"
-  columns:  [ "A", "B", "C", "D" ]
-  rows [
-    [ "label X", 15, 56, 44, 22 ]
-    [ "label Y", 1, 5, 4, 2 ]
+  "title": "Test",
+  "columns":  [ "A", "B", "C", "D" ],
+  "rows": [
+    [ "label X", 15, 56, 44, 22 ],
+    [ "label Y", 1, 5, 4, 2 ],
     [ "label Z", 14, 45, 78, 12 ]
   ]
 }

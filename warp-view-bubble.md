@@ -24,7 +24,7 @@
 
 [See complex data](complex-data).
 
-Specificic data format:
+Specific data format:
 
 ```json
 [
@@ -63,19 +63,19 @@ Specificic data format:
     %> FOR
     $gts
 %> FOR 3 ->LIST 'data' STORE
-{ $data <% 
-    'gts' STORE 
+{ $data <%
+    'gts' STORE
     $gts VALUES 'val' STORE
-    $gts NAME 
+    $gts NAME
     $gts TICKS <%
         'i' STORE
-        't' STORE 
-        [ 
+        't' STORE
+        [
           $val $i GET // x
           $t          // y
           RAND 100 *  // size
         ]
-      %> LMAP 
+      %> LMAP
   %> FOREACH
 }
 </warpview-tile>
