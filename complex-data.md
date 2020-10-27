@@ -10,16 +10,35 @@
 
 ```json
 {
-  "data": [{
-    "c": "class.name",
-    "l": { "label1": "label value"},
-    "a": { "attribute1": "attribute value"},
-    "v" : [[0,0,0,true], [0,"a"]]
-   }]
-   "globalParams": {
-       "type": "annotation",
-       "timeMode": "timestamp"
+  "data": [
+    {
+      "c": "class.name",
+      "l": {
+        "label1": "label1 value",
+        "label2": "label2 value"
+      },
+      "a": {
+        "attribute1": "attribute1 value",
+        "attribute2": "attribute2 value"
+      },
+      "v": [
+        [
+          0,
+          0,
+          0,
+          true
+        ],
+        [
+          0,
+          "a"
+        ]
+      ]
     }
+  ],
+  "globalParams": {
+    "type": "annotation",
+    "timeMode": "timestamp"
+  }
 }
 ```
 

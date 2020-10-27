@@ -25,9 +25,9 @@
 ## Data format
 [GTS](gts-format), GTS array or [complex data](complex-data).
 
-- x : latitude when available or timestamp
-- y : longitude when available or value
-- z : elevation when available or value when lat/lon available, else 0
+- x: latitude when available or timestamp
+- y: longitude when available or value
+- z: elevation when available or value when lat/lon available, else 0
 
 ## Complex data params
 [See common params](common-params)

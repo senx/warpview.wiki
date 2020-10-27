@@ -1,10 +1,10 @@
 # Spinner component
 
 ![spinner](assets/spinner.png)
- 
+
 ## CSS vars
- 
-- --warp-view-spinner-color : Spinner front color
+
+- --warp-view-spinner-color: Spinner front color
 
 # Attributes
 

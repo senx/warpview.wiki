@@ -55,10 +55,10 @@ It accepts also:
 
 ### Positions
 
-- Positions are a map with `positions` key and a list of positions and values :
-- positions only : `{"positions":[[51.5,-0.22],[51.46,-0.3],[51.42,-0.2]]}`
-- positions and one value used as dot radius : `{"positions":[[51.2,-0.12,10],[51.36,-0.0,21],[51.32,-0.2,15]]}`
-- positions and two values used as dot radius and dot fill color : `{"positions":[[51.1,-0.52,42,10],[51.56,-0.4,21,30],[51.42,-0.6,84,40],[51.3,-0.82,42,1],[51.76,-0.7,21,20]]}`
+- Positions are a map with `positions` key and a list of positions and values:
+- positions only: `{"positions":[[51.5,-0.22],[51.46,-0.3],[51.42,-0.2]]}`
+- positions and one value used as dot radius: `{"positions":[[51.2,-0.12,10],[51.36,-0.0,21],[51.32,-0.2,15]]}`
+- positions and two values used as dot radius and dot fill color: `{"positions":[[51.1,-0.52,42,10],[51.56,-0.4,21,30],[51.42,-0.6,84,40],[51.3,-0.82,42,1],[51.76,-0.7,21,20]]}`
 
     {
         'data' [
@@ -83,23 +83,23 @@ It accepts also:
 | numColorSteps | `number` | Number of steps to compute the gradient of weighted dots |
 | properties | `map` | Additional key/value properties map to add to popups |
 
-- `key` : specify render type
-- `path` : display line between positions, usefull for a trajectory
-  - `color` (optional) : path color
-  - `displayDots` (optional) : true or false, display dots at datapoints
-- `point` : display dots or markers (to specify with "render")
-  - `render` :
+- `key`: specify render type
+- `path`: display line between positions, usefull for a trajectory
+  - `color` (optional):  path color
+  - `displayDots` (optional): true or false, display dots at datapoints
+- `point`: display dots or markers (to specify with "render")
+  - `render`:
     - `dot`
       - `radius`
       - `fillColor` (optional)
       - `fillOpacity` (optional)
       - `edgeColor` (optional)
       - `edgeOpacity` (optional)
-      - `weight` (optional) : edge thickness
+      - `weight` (optional): edge thickness
     - `marker`
-      - `marker` : name of the marker icon, see [Fontawesome v4](https://mapmarker.io/documentation/font-awesome-v4-icons).
+      - `marker`: name of the marker icon, see [Fontawesome v4](https://mapmarker.io/documentation/font-awesome-v4-icons).
       - `color` (optional)
-- `legend` (optional) : text of your choice
+- `legend` (optional): text of your choice
 
 ## Specific options and globalParams
 [See common options](common-options)
@@ -126,7 +126,7 @@ It accepts also:
 | startLong | `number` | | Initial longitude | |
 | startZoom | `number` | | Initial zoom | |
 
-## Example :
+## Example:
 
 ```html
 <warpview-tile
