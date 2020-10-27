@@ -27,7 +27,7 @@ Displays Base64 image
   "data": "data:image/png;base64,iVBOR[...]ky1P3"
 }
 ```
-- **data**: Base 64 image to be displayed (could be array of) 
+- **data**: Base 64 image to be displayed (could be an array of)
 
 ## Specific options and globalParams
 

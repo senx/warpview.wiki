@@ -15,7 +15,7 @@
 
 [GTS](gts-format), GTS array or [complex data](complex-data).
 
-It accepts also: 
+It accepts also:
 
 ### GeoJSON
 
@@ -60,9 +60,9 @@ It accepts also:
 - positions and one value used as dot radius : `{"positions":[[51.2,-0.12,10],[51.36,-0.0,21],[51.32,-0.2,15]]}`
 - positions and two values used as dot radius and dot fill color : `{"positions":[[51.1,-0.52,42,10],[51.56,-0.4,21,30],[51.42,-0.6,84,40],[51.3,-0.82,42,1],[51.76,-0.7,21,20]]}`
 
-    { 
-        'data' [ 
-            { 'positions' [ 
+    {
+        'data' [
+            { 'positions' [
                 [ 51.5 -0.22 ]
                 [ 51.46 -0.3 ]
                 [ 51.42 -0.2 ]
@@ -76,11 +76,11 @@ It accepts also:
 |------|------|-------------|
 | borderColor | `string` | Border color of the markers |
 | key | `string` | Override the computed label |
-| minColor | `string` | Minimum color of wheighted dots |
-| maxColor | `string` | Maximum color of wheighted dots |
-| startColor | `string` | Starting color of wheighted dots |
-| endColor | `string` | Ending color of wheighted dots |
-| numColorSteps | `number` | Number of steps to compute the grdient of wheighted dots |
+| minColor | `string` | Minimum color of weighted dots |
+| maxColor | `string` | Maximum color of weighted dots |
+| startColor | `string` | Starting color of weighted dots |
+| endColor | `string` | Ending color of weighted dots |
+| numColorSteps | `number` | Number of steps to compute the gradient of weighted dots |
 | properties | `map` | Additional key/value properties map to add to popups |
 
 - `key` : specify render type
@@ -107,9 +107,9 @@ It accepts also:
 | Name | Type | Default | Description |
 |------|------|---------|-------------|
 | timeMode | `string` | 'date' | date, timestamp |
-| minColor | `string` | | Minimum color of wheighted dots |
-| maxColor | `string` | | Maximum color of wheighted dots |
-| numColorSteps | `number` | 5 | Number of steps to compute the grdient of wheighted dots |
+| minColor | `string` | | Minimum color of weighted dots |
+| maxColor | `string` | | Maximum color of weighted dots |
+| numColorSteps | `number` | 5 | Number of steps to compute the gradient of weighted dots |
 | map |  `object` | {} | Specific map object described below |
 
 ### Map object

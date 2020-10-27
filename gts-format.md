@@ -3,15 +3,15 @@
 ## Attributes
 
 - `c`: Class name
-- `l`: Labals key/value map
-- `a`: Attrivutes key/value map
+- `l`: Labels key/value map
+- `a`: Attributes key/value map
 - `v`: Values array
 
 ## Values
 
 `[ timestamp [latitude] [longitude] [elevation] value ]`
 
-### Samples: 
+### Samples:
 
 - `[1597736448696219,39.98422895092517,-4.713335009291768,638,true]`
 - `[1597736448696219,39.98422895092517,-4.713335009291768,638,42]`

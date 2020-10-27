@@ -32,7 +32,7 @@
 ## Complex data params
 [See common params](common-params)
 
-## Otions and globalParams
+## Options and globalParams
 [See common options](common-options)
 
 ## Sample
