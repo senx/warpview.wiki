@@ -41,7 +41,7 @@ Emit selected GTS.
 }
 ```
 
-## Data format
+## Data format
 
 [GTS](gts-format), GTS array or [complex data](complex-data).
 

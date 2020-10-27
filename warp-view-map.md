@@ -110,7 +110,7 @@ It accepts also:
 | minColor | `string` | | Minimum color of weighted dots |
 | maxColor | `string` | | Maximum color of weighted dots |
 | numColorSteps | `number` | 5 | Number of steps to compute the gradient of weighted dots |
-| map |  `object` | {} | Specific map object described below |
+| map |  `object` | {} | Specific map object described below |
 
 ### Map object
 
@@ -122,9 +122,9 @@ It accepts also:
 | heatOpacity | `number` | 0.5 | Opacity of heat-point | Not tested |
 | heatControls | `boolean` | false | Display controls to modify heat radius, blur and opacity | Not tested |
 | mapType | `string` | 'DEFAULT' | Backgrount tile server to use, accepted values are: NONE, DEFAULT, HOT, TOPO, TOPO2, SURFER, HYDRA, HYDRA2, TONER, TONER_LITE, TERRAIN, ESRI, SATELLITE, OCEANS, GRAY, GRAYSCALE, WATERCOLOR, CARTODB, CARTODB_DARK | |
-| startLat | `number` | | Initial latitude | |
-| startLong | `number` | | Initial longitude | |
-| startZoom | `number` | | Initial zoom | |
+| startLat | `number` | | Initial latitude | |
+| startLong | `number` | | Initial longitude | |
+| startZoom | `number` | | Initial zoom | |
 
 ## Example:
 
