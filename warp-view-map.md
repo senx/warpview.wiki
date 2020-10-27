@@ -60,6 +60,16 @@ It accepts also:
 - positions and one value used as dot radius : `{"positions":[[51.2,-0.12,10],[51.36,-0.0,21],[51.32,-0.2,15]]}`
 - positions and two values used as dot radius and dot fill color : `{"positions":[[51.1,-0.52,42,10],[51.56,-0.4,21,30],[51.42,-0.6,84,40],[51.3,-0.82,42,1],[51.76,-0.7,21,20]]}`
 
+    { 
+        'data' [ 
+            { 'positions' [ 
+                [ 51.5 -0.22 ]
+                [ 51.46 -0.3 ]
+                [ 51.42 -0.2 ]
+            ] }
+        ]
+    }
+
 ## Specific complex data params
 
 | Name | Type | Description |
@@ -92,7 +102,7 @@ It accepts also:
 - `legend` (optional) : text of your choice
 
 ## Specific options and globalParams
-[See common options](options)
+[See common options](common-options)
 
 | Name | Type | Default | Description |
 |------|------|---------|-------------|

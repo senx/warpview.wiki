@@ -143,7 +143,7 @@ The main component is [tile](warp-view-tile)
     <td align="center">
       <img src="assets/pictos_warpview_200-17.png" width=100px height=100px >
       <br>
-      <a href="warp-view-polar">polar chart</a>
+      <a href="warp-view-polar">Polar chart</a>
     </td>
     <td align="center">
       <img src="assets/pictos_warpview_200-18.png" width=100px height=100px >

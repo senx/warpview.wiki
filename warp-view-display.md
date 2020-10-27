@@ -23,16 +23,16 @@ Displays alphanumeric value, a date or a duration
 [GTS](gts-format), GTS array or [complex data](complex-data).
 
 ## Specific complex data params
-[See common params](params)
+[See common params](common-params)
 
 ## Specific options and globalParams
-[See common options](options)
+[See common options](common-options)
 
 | Name | Type | Default | Description |
 |------|------|---------|-------------|
 | timeMode | `string` | 'date' | date, duration or custom |
-| bgColor | `string` | | Background color |
-| fontColor | `string` | | Font color |
+| bgColor | `string` | | Background color |
+| fontColor | `string` | | Font color |
 
 ## Samples
 

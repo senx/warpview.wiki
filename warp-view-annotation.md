@@ -45,10 +45,10 @@ Expanded version:
 [GTS](gts-format), GTS array or [complex data](complex-data).
 
 ## Complex data params
-[See common params](params)
+[See common params](common-params)
 
 ## Options and globalParams
-[See common options](options)
+[See common options](ocommon-ptions)
 
 | Name | Type | Default | Description |
 |------|------|---------|-------------|

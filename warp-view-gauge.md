@@ -50,7 +50,7 @@
 | maxValue | `number` | Maximum value for current gauge |
 
 ## Specific options and globalParams
-[See common options](options)
+[See common options](common-options)
 
 | Name | Type | Description |
 |------|------|-------------|

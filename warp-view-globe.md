@@ -30,7 +30,7 @@
 | datasetColor | `string` | Color of the trace |
 
 ## Specific options and globalParams
-[See common options](options)
+[See common options](common-options)
 
 
 ## Sample
