@@ -107,9 +107,9 @@ It accepts also:
 | Name | Type | Default | Description |
 |------|------|---------|-------------|
 | timeMode | `string` | 'date' | date, timestamp |
-| minColor | `string` | | Minimum color of weighted dots |
-| maxColor | `string` | | Maximum color of weighted dots |
-| numColorSteps | `number` | 5 | Number of steps to compute the gradient of weighted dots |
+| minColor | `string` | | Minimum color of wheighted dots |
+| maxColor | `string` | | Maximum color of wheighted dots |
+| numColorSteps | `number` | 5 | Number of steps to compute the grdient of wheighted dots |
 | map |  `object` | {} | Specific map object described below |
 
 ### Map object
@@ -121,7 +121,7 @@ It accepts also:
 | heatBlur | `number` | 15 | Amount of blur | Not tested |
 | heatOpacity | `number` | 0.5 | Opacity of heat-point | Not tested |
 | heatControls | `boolean` | false | Display controls to modify heat radius, blur and opacity | Not tested |
-| mapType | `string` | 'DEFAULT' | Backgrount tile server to use, accepted values are: NONE, DEFAULT, HOT, TOPO, TOPO2, SURFER, HYDRA, HYDRA2, TONER, TONER_LITE, TERRAIN, ESRI, SATELLITE, OCEANS, GRAY, GRAYSCALE, WATERCOLOR, CARTODB, CARTODB_DARK | |
+| mapType | `string` | 'DEFAULT' | Background tile server to use, accepted values are: NONE, DEFAULT, HOT, TOPO, TOPO2, SURFER, HYDRA, HYDRA2, TONER, TONER_LITE, TERRAIN, ESRI, SATELLITE, OCEANS, GRAY, GRAYSCALE, WATERCOLOR, CARTODB, CARTODB_DARK | |
 | startLat | `number` | | Initial latitude | |
 | startLong | `number` | | Initial longitude | |
 | startZoom | `number` | | Initial zoom | |
