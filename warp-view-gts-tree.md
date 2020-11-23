@@ -54,6 +54,10 @@ Emit selected GTS.
 ## Specific options and globalParams
 [See common options](common-options)
 
+| Name | Type | Default | Description |
+|------|------|---------|-------------|
+| foldGTSTree | `boolean` | false | Folds the GTS tree |
+
 ## Sample
 
 ```html

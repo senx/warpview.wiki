@@ -52,7 +52,7 @@ Expanded version:
 
 | Name | Type | Default | Description |
 |------|------|---------|-------------|
-| showRangeSelector | `boolean` | true | Display a time range selector |
+| expandAnnotation |  `boolean` | false | Expand annotations |
 | timeMode | `string` | 'date' | date, timestamp |
 
 

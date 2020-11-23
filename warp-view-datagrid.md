@@ -51,6 +51,17 @@
 ## Specific complex data params
 [See common params](common-params)
 
+```json
+{
+'title' 'Test'
+'columns'  [ 'Name' 'A' 'B' 'C' 'D' ]
+'rows' [
+      [ 'label X' 15 56 44 22 ]
+      [ 'label Y' 1 5 4 2 ]
+      [ 'label Z' 14 45 78 12 ]
+    ]
+}
+```
 | Name | Type | Description |
 |------|------|-------------|
 | key | `string` | Override the computed label |
@@ -63,6 +74,25 @@
 | timeMode | `string` | 'date' | date, timestamp |
 
 ## Sample
+
+```html
+<warpview-tile
+          url="https://warp.senx.io/api/v0/exec"
+          responsive="true"
+          type="datagrid">
+          {
+'title' 'Test'
+'columns'  [ 'Name' 'A' 'B' 'C' 'D' ]
+'rows' [
+  [ 'label X' 15 56 44 22 ]
+  [ 'label Y' 1 5 4 2 ]
+  [ 'label Z' 14 45 78 12 ]
+]
+} 'values' STORE
+{ 'data' $values }
+</warpview-tile>
+```
+
 
 ```html
 <warpview-tile

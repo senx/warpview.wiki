@@ -56,6 +56,8 @@ See:
 | Name | Type | Default | Description |
 |------|------|---------|-------------|
 | showControls | `boolean` | true | Display plot's controls and toggles |
+| showGTSTree | `boolean` | true | Display the GTS tree |
+| foldGTSTree | `boolean` | false | Folds the GTS tree |
 
 See:
 - [chart](warp-view-chart)

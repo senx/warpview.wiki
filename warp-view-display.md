@@ -30,7 +30,7 @@ Displays alphanumeric value, a date or a duration
 
 | Name | Type | Default | Description |
 |------|------|---------|-------------|
-| timeMode | `string` | 'date' | date, duration or custom |
+| timeMode | `string` | 'custom' | date, duration or custom, custom by default |
 | bgColor | `string` | | Background color |
 | fontColor | `string` | | Font color |
 
@@ -64,5 +64,28 @@ Displays alphanumeric value, a date or a duration
           responsive="true" unit="°C"
           type="display">
 { 'data' 42  'globalParams' { 'timeMode' 'custom' } }
+</warpview-tile>
+```
+
+```html
+<warpview-tile
+          url="https://warp.senx.io/api/v0/exec"
+          responsive="true" unit="°C"
+          type="display">
+{
+  'data' { 'text' 'SenX.io' }
+  'globalParams' { 'bgColor' '#f57f17' 'fontColor' '#bc5100' }
+}
+</warpview-tile>
+```
+
+```html
+<warpview-tile
+          url="https://warp.senx.io/api/v0/exec"
+          responsive="true" unit="°C"
+          type="display">
+{
+  'data' { 'text' 'SenX.io' 'url' 'https://senx.io' }
+}
 </warpview-tile>
 ```
