@@ -14,5 +14,4 @@
 | showErrors |  `boolean` | true | Display errors if any |
 | showStatus |  `boolean` | true | Display the Warp 10 execution status |
 | expandAnnotation |  `boolean` | false | Expand annotations |
-
 | scheme | `string` | 'WARP10' | Color scheme (COHESIVE, COHESIVE_2, BELIZE, VIRIDIS, MAGMA, INFERNO, PLASMA, YL_OR_RD, YL_GN_BU, BU_GN, WARP10, NINETEEN_EIGHTY_FOUR, ATLANTIS, DO_ANDROIDS_DREAM, DELOREAN, CTHULHU, ECTOPLASM, T_MAX_400_FILM ) |
