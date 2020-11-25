@@ -16,20 +16,22 @@ This a collection of charting [web components](https://fr.wikipedia.org/wiki/Com
 <html>
 <head>
   <title>Test</title>
- 
+<script src="https://cdn.jsdelivr.net/npm/@senx/warpview/elements/warpview-elements.js"></script>
 </head>
 <body>
-  <warp-view-spinner />
   
   <div style="width: 100%; height: 800px;">
-    <warp-view-tile url="https:/warp10-backend/api/v0/exec" responsive="true" showLegend="false"
-      chart-title="">
-    
-      // WARPSCRIPT
-      
+    <warp-view-tile 
+      url="https:/warp10-backend/api/v0/exec"
+      options='{"showDots":false,"scheme":"WARP10"}' 
+      type="line"
+      responsive="true" 
+      chart-title="Sample"
+    >NEWGTS 'g' STORE
+      0 9 <% 'ts' STORE $g $ts STU * NOW + NaN NaN NaN RAND ADDVALUE DROP %> FOR
+      $g 
     </warp-view-tile>
   </div>
-  <script src="https://unpkg.com/@senx/warpview/warpview/elements/warpview-elements.js"></script>
 </body>
 </html>
 ```
