@@ -5,8 +5,8 @@ Execute WarpScript against a Warp 10 instance and display result according to a 
 ## CSS vars
 
 - Tooltip
-  - --warp-view-chart-legend-bg
-  - --warp-view-chart-legend-color
+  - --warp-view-tooltip-color
+  - --warp-view-tooltip-bg
   - --gts-classname-font-color
   - --gts-labelname-font-color
   - --gts-attrname-font-color
